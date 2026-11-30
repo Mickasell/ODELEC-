@@ -57,15 +57,12 @@ if (projectSlider && projectList) {
   const slideIndex = projectSlider.children.length;
   projectSlider.insertAdjacentHTML("beforeend", `
     <div class="slide">
-      <img src="photo/neuilly-plaisance.webp" alt="Façade des logements à Neuilly-Plaisance, photo Image Contemporaine">
-      <p class="city-name">Neuilly-Plaisance</p>
-    </div>
+      <img src="photo/neuilly-plaisance-sans-logo.webp" alt="Façade des logements à Neuilly-Plaisance, photo Image Contemporaine">    </div>
   `);
   projectList.insertAdjacentHTML("beforeend", `
     <li>
       <a href="#chantier"><h3>Neuilly-Plaisance</h3></a>
       <h4>Construction de 38 logements – 5 rue Raspail, 93360 Neuilly-Plaisance</h4>
-      <p>Installation électrique par ODELEC</p>
     </li>
   `);
   projectList.lastElementChild.querySelector("a").addEventListener("click", () => showSlide(slideIndex));
