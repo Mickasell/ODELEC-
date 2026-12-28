@@ -57,7 +57,9 @@ if (projectSlider && projectList) {
   const slideIndex = projectSlider.children.length;
   projectSlider.insertAdjacentHTML("beforeend", `
     <div class="slide">
-      <img src="photo/neuilly-plaisance-sans-logo.webp" alt="Façade des logements à Neuilly-Plaisance, photo Image Contemporaine">    </div>
+      <img src="photo/neuilly-plaisance-sans-logo.webp" alt="Façade des logements à Neuilly-Plaisance, photo Image Contemporaine">
+      <p class="city-name">Neuilly-Plaisance</p>
+    </div>
   `);
   projectList.insertAdjacentHTML("beforeend", `
     <li>
