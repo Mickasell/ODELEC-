@@ -1,165 +1,61 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
- <link rel="stylesheet" href="css/style.css?v=2" />
-  <script src="main.js?v=2" defer></script>
-  <title>Odelec</title>
-  <style>
-    .home-banner {
-      background-image: linear-gradient(rgba(0, 19, 39, 0.53), rgba(0, 19, 39, 0.53)),
-        url("photo/Bertillon2.png");
-      background-position: center 42%;
-    }
-
-    #chantier .slide img {
-      aspect-ratio: 16 / 9;
-      object-fit: cover;
-    }
-
-    #chantier .slide .project-photo-retouched {
-      object-position: center 12%;
-    }
-
-    #chantier .city-name {
-      top: auto;
-      bottom: 12px;
-      margin: 0;
-      max-width: calc(100% - 24px);
-      transform: translateX(-50%);
-      font-size: clamp(0.875rem, 3vw, 1.125rem);
-    }
-  </style>
-</head>
-<body>
-  <!-- NAVIGATION -->
-  <nav>
-  <div class="logo">
-  <a href="index.html">
- <img src="photo/logo5.png?v=5" alt="ODELEC">
-  </a>
-</div>
-  <button class="burger" onclick="toggleMenu()">☰</button>
-
-  <ul id="nav-menu">
-    <li><a href="#chantier">Opérations</a></li>
-    <li><a href="#realisation">Réalisations</a></li>
-    <li><a href="#expertise">Expertise</a></li>
-    <li><a href="borne-recharge.html">Particuliers</a></li>
-    <li><a href="contact.html">Contact</a></li>
-  </ul>
-</nav>
-
-  <!-- HEADER -->
-  <header class="home-banner">
-    <div class="highlight">
-      <h1>Bienvenue chez Odelec</h1>
-      <p>Expert en installation électrique courant-fort courant-faible</p>
-    </div>
-  </header>
-
-  <!-- SLIDER -->
-  <section id="chantier" class="chantier">
-    <h2>Nos installations électriques</h2>
-    <div class="slider-wrapper">
-      <div class="slider-container" id="slider-container">
-        <div class="slider" id="slider">
-          <div class="slide"><img src="photo/FONTENAY3.png" alt="Fontenay-Sous-Bois" /><p class="city-name">Fontenay-Sous-Bois</p></div>
-          <div class="slide"><img src="photo/Bertillon2.png" alt="Paris" /><p class="city-name">Paris - Bertillon</p></div>
-          <div class="slide"><img src="photo/SAVIGNY4.png" alt="Savigny-sur-Orge" /><p class="city-name">Savigny-sur-Orge</p></div>
-          <div class="slide"><img class="project-photo-retouched" src="photo/thiais-m-n-retouche.webp" alt="Thiais M et N" /><p class="city-name">Thiais M et N</p></div>
-          <div class="slide"><img src="photo/VITRY SUR SEINE.png" alt="Vitry-sur-Seine" /><p class="city-name">Vitry-sur-Seine</p></div>
-          <div class="slide"><img class="project-photo-retouched" src="photo/thiais-h-j-retouche.webp" alt="Thiais H et J" /><p class="city-name">Thiais H et J</p></div>
-          <div class="slide"><img src="photo/THIAIS BIERRY.png" alt="Thiais Bierry" /><p class="city-name">Thiais Bierry</p></div>
-          <div class="slide"><img src="photo/THIAIS ORVILLIERS.png" alt="Thiais Orvilliers" /><p class="city-name">Thiais Orvilliers</p></div>
-          <div class="slide"><img class="project-photo-retouched" src="photo/chatou-retouche.webp" alt="Chatou" /><p class="city-name">Chatou</p></div>
-          <div class="slide"><img src="photo/THIAIS ST.png" alt="Thiais S et T" /><p class="city-name">Thiais S et T</p></div>
-          <div class="slide"><img class="project-photo-retouched" src="photo/ivry-retouche.webp" alt="Ivry" /><p class="city-name">Ivry-sur-Seine</p></div>
-          <div class="slide"><img src="photo/ROMAINVILLE.png" alt="Romainville" /><p class="city-name">Romainville</p></div>
-        </div>
-      </div>
-      <button class="arrow left" onclick="showSlide(currentIndex - 1)">&#10094;</button>
-      <button class="arrow right" onclick="showSlide(currentIndex + 1)">&#10095;</button>
-    </div>
-  </section>
-
-  <!-- RÉALISATIONS -->
-<section id="realisation" class="realisations">
-  <h2>Description de nos installations</h2>
-  <ul>
-    <li><a href="#chantier" onclick="showSlide(0)"><h3>Fontenay-sous-bois</h3></a><h4>Construction de 165 logements, d'un commerce et 2 niveaux de parkings – 3-5 Avenue du Maréchal de Tasigny 94033</h4></li>
-    <li><a href="#chantier" onclick="showSlide(1)"><h3>Paris-Bertillon</h3></a><h4>Construction de 68 logements sociaux et d'une crèche Rue Alphonse Bertillon 75015</h4></li>
-    <li><a href="#chantier" onclick="showSlide(2)"><h3>Savigny-sur-Orge</h3></a><h4>Construction de 54 logements locatifs sociaux 66-68 Avenue Des Marronniers 91600</h4></li>
-    <li><a href="#chantier" onclick="showSlide(3)"><h3>Thiais M et N</h3></a><h4>Construction de 55 logements M et N 4 Rue Des Eglantiers 94320</h4></li>
-    <li><a href="#chantier" onclick="showSlide(4)"><h3>Vitry-sur-Seine</h3></a><h4>Construction de 52 logements locatifs et sociaux et d'une cellule commerciale 93 Avenue Paul Vaillant Couturier 94081</h4></li>
-    <li><a href="#chantier" onclick="showSlide(5)"><h3>Thiais H et J</h3></a><h4>Construction de 74 logements 3 rue Joosephine Beker 91600</h4></li>
-    <li><a href="#chantier" onclick="showSlide(6)"><h3>Thiais Bierry</h3></a><h4>Construction de 31 logements et 2 niveaux de sous-sols 15 rue Marcel Bierry 94320</h4></li>
-    <li><a href="#chantier" onclick="showSlide(7)"><h3>Thiais Orvilliers</h3></a><h4>Construction de 42 logements et 2 niveaux de sous-sols 46 rue des Orvilliers 94320</h4></li>
-    <li><a href="#chantier" onclick="showSlide(8)"><h3>Chatou</h3></a><h4>Construction de 63 logements et parking 33 route du Vesinet 78400</h4></li>
-    <li><a href="#chantier" onclick="showSlide(9)"><h3>Thiais S et T</h3></a><h4>Construction de 43 logements Rue de la couture du moulin - Rue de la galaise 94320</h4></li>
-    <li><a href="#chantier" onclick="showSlide(10)"><h3>Ivry-sur-Seine</h3></a><h4>Construction de 58 logements et un commerce Angle Rue Pierre Rigaud et Rue Maurice Couderchet 94205</h4></li>
-    <li><a href="#chantier" onclick="showSlide(11)"><h3>Romainville</h3></a><h4>Construction de 202 logements neufs 6 Rue Berthe Kolochine-Erber 93230</h4></li>
-  </ul>
-
-  <div id="particulier-btn" style="display:none;text-align:center;margin-top:50px;">
-    <a href="borne-recharge.html#devis"
-       style="display:inline-block;background:#20c763;color:white;padding:18px 36px;border-radius:12px;text-decoration:none;font-weight:bold;font-size:18px;">
-       🚗 Convaincu par nos réalisations ? Demander mon devis gratuitement
-    </a>
-  </div>
-</section>
-
- <!-- EXPERTISE -->
-<section id="expertise" class="expertise">
-
-    <h2>Notre expertise</h2>
-
-    <div class="expertise-card">
-
-        <p>
-            Depuis <strong>2019</strong>, ODELEC accompagne les entreprises générales
-            dans la réalisation d'installations électriques pour des logements
-            collectifs, commerces et parkings en Île-de-France.
-        </p>
-
-      <div class="expertise-stats">
-
-    <div class="stat">
-        <h3>900+</h3>
-        <span>Logements réalisés</span>
-    </div>
-
-    <div class="stat">
-        <h3>2019</h3>
-        <span>Création de l'entreprise</span>
-    </div>
-
-    <div class="stat">
-        <h3>CF / CFA</h3>
-        <span>Courants forts et faibles</span>
-    </div>
-
-</div>
-        <p class="expertise-text">
-            Notre équipe intervient sur les installations en courants forts et
-            courants faibles, de l'étude jusqu'à la mise en service des équipements,
-            avec un haut niveau d'exigence en matière de qualité et de sécurité.
-        </p>
-
-    </div>
-
-</section>
-  <!-- CONTACT -->
-<section id="contact" class="contact-form">
-
-  <h2>Contactez ODELEC</h2>
-
-  <p style="text-align:center;margin-bottom:35px;">
-    Vous avez un projet ? Remplissez le formulaire ci-dessous, nous vous répondrons rapidement.
-  </p>
-
-  <form action="https://api.web3forms.com/submit" method="POST">
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ODELEC | Électricité du bâtiment en Île-de-France</title>
+<meta name="description" content="Installations électriques en courants forts et faibles pour logements collectifs, commerces et parkings en Île-de-France. Découvrez les réalisations d’ODELEC.">
+<style>
+*{box-sizing:border-box}html{scroll-padding-top:84px}body{margin:0;font:16px/1.5 Arial,sans-serif;color:#03152a;--lime:#43eb89;--navy:#011026;--pad:max(6vw,(100vw - 1300px)/2)}
+a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none;padding:0}header,nav,.actions,.row,footer,.stats{display:flex;align-items:center;justify-content:space-between;gap:24px}
+header,footer{background:var(--navy);color:white;padding:0 var(--pad);font-size:15px}header{height:80px;position:sticky;top:0;z-index:3}header img{display:block;width:164px}nav{gap:3vw}nav a:hover,footer a:hover{color:var(--lime)}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:24px;background:var(--lime);color:var(--navy);font-weight:bold;font-size:15px;padding:15px 22px;border-radius:5px}.cta:hover{background:#82ffb6;color:#011026}nav .cta{padding:11px 18px}
+#menu{display:none}section{padding:80px var(--pad)}#chantier{position:relative;isolation:isolate;background:var(--navy);color:white;min-height:clamp(560px,68vh,760px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-block:80px 115px}
+#chantier img,#chantier:before{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+#chantier:before{content:"";z-index:-1;background:linear-gradient(90deg,#011026f7,#011026bc 38%,transparent 85%),linear-gradient(0deg,#011026c9,transparent 32%)}
+.kicker{display:flex;align-items:center;gap:13px;text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:bold}.kicker:before{content:"";width:32px;height:3px;background:#11ce65}
+h1,h2,h3,p{margin:0}h1,h2{letter-spacing:-.05em;line-height:1.04}h1{font-size:clamp(48px,5.4vw,86px);margin:25px 0}em{font-style:normal;color:var(--lime)}#chantier p{max-width:520px;font-size:19px;color:#edf4ff;text-wrap:pretty}.actions{margin-top:32px;gap:28px;font-size:15px;font-weight:bold}.actions a:last-child:hover{text-decoration:underline}
+#caption{position:absolute;right:var(--pad);bottom:28px;text-align:right;border-right:3px solid var(--lime);padding-right:16px}small{display:block;font-size:14px}
+.stats{padding:34px var(--pad);border-bottom:1px solid #dae2ea}.stats div{width:33%;display:flex;align-items:center;justify-content:center;gap:18px}.stats div+div{border-left:1px solid #d6dee7}.stats b{font-size:clamp(34px,4vw,64px);letter-spacing:-.06em;line-height:1}.stats span{color:#465569;max-width:110px;line-height:1.25}
+h2{font-size:clamp(36px,4vw,60px);margin:18px 0 36px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px 22px}.project{text-align:left;align-self:start}.project img{width:100%;aspect-ratio:1.46;object-fit:cover;border-radius:8px;display:block;margin-bottom:18px}.project strong{font-size:22px;letter-spacing:-.03em;display:flex;justify-content:space-between}.project strong:after{content:"<i aria-hidden="true"></i>";color:#008943}.project:hover strong{color:#007d44}.project small{color:#526378;margin-top:4px}#more{display:block;margin:40px auto 0;border:1px solid;padding:12px 22px;border-radius:5px}
+#expertise{background:var(--navy);color:white}article{border-top:1px solid #415064;padding:20px 10px 10px 0}article b{color:var(--lime);font:15px monospace}h3{font-size:23px;margin:16px 0 6px}article p{color:#c6d3e2}
+#contact{display:grid;grid-template-columns:4fr 5fr;gap:6vw;background:#f2f6fa}#contact a{display:inline-block;margin-top:30px;border-bottom:2px solid #16bd63;font-weight:bold}form{display:grid;grid-template-columns:1fr 1fr;gap:14px}input,textarea,select{width:100%;min-width:0;background:white;border:1px solid #bbc8d5;padding:14px;border-radius:4px}label,select,textarea,form button{grid-column:1/-1}label{margin-bottom:-8px}footer{padding-block:28px}
+dialog{width:min(1000px,95vw);padding:0;border:0;background:var(--navy);color:white;border-radius:8px}dialog::backdrop{background:#010b1ee8}dialog img{display:block;width:100%;height:62vh;object-fit:contain}dialog button{font-size:25px;width:44px;height:44px;background:var(--navy);border-radius:50%}dialog button:hover{color:var(--lime)}#close{position:absolute;right:10px;top:10px}.row{padding:16px;gap:6px;text-align:center}.row button{flex-shrink:0}
+@media(max-width:900px){#menu{display:block;padding:10px}nav{display:none;position:absolute;top:100%;left:0;width:100%;background:var(--navy);padding:24px;flex-direction:column;gap:22px}nav.open{display:flex}.grid{grid-template-columns:1fr 1fr}#contact{grid-template-columns:1fr}.stats div{flex-direction:column;gap:8px;text-align:center}.stats{gap:0;font-size:14px}#chantier:before{background:linear-gradient(90deg,#011026dc,#01102655),linear-gradient(0deg,#011026af,transparent)}}
+@media(max-width:620px){header{height:66px}header img{width:136px}section{padding-block:52px}.grid,form{grid-template-columns:1fr}h1{font-size:9.5vw}#chantier{padding-block:66px 105px;min-height:560px}#chantier p{font-size:17px}.kicker{font-size:10px;letter-spacing:1.5px}.actions{align-items:flex-start;flex-direction:column;gap:18px}.stats{padding:26px 2vw;font-size:12px}.stats span{max-width:90px}footer{flex-wrap:wrap;font-size:13px}.row{font-size:14px;padding:10px 4px}dialog img{height:48vh}}
+</style></head>
+<body id="haut">
+<header><a href="#haut"><img src="photo/logo5.png" alt="ODELEC"></a>
+<button id="menu" aria-controls="nav-menu" aria-expanded="false">Menu ☰</button>
+<nav id="nav-menu"><a href="#realisation">Réalisations</a><a href="#expertise">Expertises</a><a href="borne-recharge.html">Particuliers</a><a href="#contact" class="cta">Nous contacter <i aria-hidden="true"></i></a></nav></header>
+<main><section id="chantier">
+<img src="photo/neuilly-plaisance-sans-logo.webp" fetchpriority="high" alt="Façade des logements à Neuilly-Plaisance, photo Image Contemporaine">
+<div class="kicker">Île-de-France · Depuis 2019</div>
+<h1>L’électricité du neuf<em>.</em><br>Du plan à la mise<br>en service<em>.</em></h1>
+<p>ODELEC réalise vos installations en courants forts et faibles pour les logements collectifs, les commerces et les parkings.</p>
+<div class="actions"><a class="cta" href="#contact">Demander un chiffrage <i aria-hidden="true"></i></a><a href="#realisation">Nos réalisations ↓</a></div>
+<button id="caption">Neuilly-Plaisance (93)<small>38 logements collectifs <i aria-hidden="true"></i></small></button></section>
+<div class="stats"><div><b>945</b><span>logements référencés</span></div><div><b>13</b><span>opérations présentées</span></div><div><b>2019</b><span>année de création</span></div></div>
+<section id="realisation"><div class="kicker">Chantiers en Île-de-France</div><h2>Nos réalisations</h2><div class="grid" id="projects"><button class="project" ><img loading="lazy" src="photo/FONTENAY3.png" alt=""><strong>Fontenay-sous-Bois</strong><span>165 logements, commerce et parking sur deux niveaux</span><small>3-5 avenue du Maréchal-de-Tassigny</small></button>
+<button class="project" ><img loading="lazy" src="photo/Bertillon2.png" alt=""><strong>Paris 15ᵉ</strong><span>68 logements sociaux et crèche</span><small>Rue Alphonse Bertillon</small></button>
+<button class="project" ><img loading="lazy" src="photo/neuilly-plaisance-sans-logo.webp" alt=""><strong>Neuilly-Plaisance</strong><span>38 logements collectifs</span><small>5 rue Raspail</small></button>
+<button class="project" hidden><img loading="lazy" src="photo/ROMAINVILLE.png" alt=""><strong>Romainville</strong><span>202 logements neufs</span><small>6 rue Berthe-Kolochine-Erber</small></button>
+<button class="project" hidden><img loading="lazy" src="photo/chatou-retouche.webp" alt=""><strong>Chatou</strong><span>63 logements et parking</span><small>33 route du Vésinet</small></button>
+<button class="project" hidden><img loading="lazy" src="photo/SAVIGNY4.png" alt=""><strong>Savigny-sur-Orge</strong><span>54 logements locatifs sociaux</span><small>66-68 avenue des Marronniers</small></button>
+<button class="project" hidden><img loading="lazy" src="photo/VITRY SUR SEINE.png" alt=""><strong>Vitry-sur-Seine</strong><span>52 logements et cellule commerciale</span><small>93 avenue Paul-Vaillant-Couturier</small></button>
+<button class="project" hidden><img loading="lazy" src="photo/ivry-retouche.webp" alt=""><strong>Ivry-sur-Seine</strong><span>58 logements et commerce</span><small>Angle des rues Pierre-Rigaud et Maurice-Couderchet</small></button>
+<button class="project" hidden><img loading="lazy" src="photo/thiais-m-n-retouche.webp" alt=""><strong>Thiais · M et N</strong><span>55 logements</span><small>4 rue des Églantiers</small></button>
+<button class="project" hidden><img loading="lazy" src="photo/thiais-h-j-retouche.webp" alt=""><strong>Thiais · H et J</strong><span>74 logements</span><small>3 rue Joséphine-Baker</small></button>
+<button class="project" hidden><img loading="lazy" src="photo/THIAIS BIERRY.png" alt=""><strong>Thiais · Bierry</strong><span>31 logements et deux niveaux de sous-sol</span><small>15 rue Marcel-Bierry</small></button>
+<button class="project" hidden><img loading="lazy" src="photo/THIAIS ORVILLIERS.png" alt=""><strong>Thiais · Orvilliers</strong><span>42 logements et deux niveaux de sous-sol</span><small>46 rue des Orvilliers</small></button>
+<button class="project" hidden><img loading="lazy" src="photo/THIAIS ST.png" alt=""><strong>Thiais · S et T</strong><span>43 logements</span><small>Rue de la Couture-du-Moulin et rue de la Galaise</small></button></div>
+<button id="more" aria-expanded="false" aria-controls="projects">Voir les 13 réalisations ↓</button></section>
+<section id="expertise"><div class="kicker">Courants forts et faibles</div><h2>Nos expertises</h2><div class="grid">
+<article><b>01</b><h3>Courants forts</h3><p>Tableaux généraux basse tension, tableaux de logements et distribution électrique.</p></article>
+<article><b>02</b><h3>Courants faibles</h3><p>Interphonie, contrôle d’accès, fibre optique et réseaux de communication.</p></article>
+<article><b>03</b><h3>Colonnes montantes</h3><p>Colonnes électriques et dérivations individuelles jusqu’aux logements.</p></article>
+<article><b>04</b><h3>Recharge électrique</h3><p>Prééquipement des parkings et installation de bornes de recharge.</p></article>
+<article><b>05</b><h3>Sécurité incendie</h3><p>Éclairage de sécurité et commandes de désenfumage.</p></article>
+<article><b>06</b><h3>Éclairage</h3><p>Études d’éclairement et installation de luminaires dans les halls, circulations et espaces extérieurs.</p></article></div></section>
+<section id="contact"><div><div class="kicker">Contact professionnel</div><h2>Un projet à chiffrer ?</h2><p>Indiquez la ville, le nombre de logements et la date de remise des offres. Vous pouvez joindre un lien vers votre dossier de consultation dans le message.</p><a href="borne-recharge.html#devis">Particuliers · Devis pour une borne <i aria-hidden="true"></i></a></div><form action="https://api.web3forms.com/submit" method="POST">
 
     <input type="hidden" name="access_key" value="22ab2130-d4ce-48cf-b9e3-3def6938b5bf">
 
@@ -167,13 +63,13 @@
 
     <input type="hidden" name="redirect" value="https://mickasell.github.io/ODELEC-/merci.html">
 
-    <input type="text" name="Nom" placeholder="Nom et prénom" required>
+    <input type="text" name="Nom" aria-label="Nom et prénom" placeholder="Nom et prénom" required>
 
-    <input type="email" name="Email" placeholder="Adresse e-mail" required>
+    <input type="email" name="Email" aria-label="Adresse e-mail" placeholder="Adresse e-mail" required>
 
-    <input type="tel" name="Téléphone" placeholder="Téléphone" required>
+    <input type="tel" name="Téléphone" aria-label="Téléphone" placeholder="Téléphone" required>
 
-    <input type="text" name="Ville" placeholder="Ville">
+    <input type="text" name="Ville" aria-label="Ville" placeholder="Ville">
 
     <label for="projet">Type de projet *</label>
 
@@ -201,27 +97,48 @@
     <textarea
       name="Message"
       rows="6"
-      placeholder="Décrivez votre projet..."
+      aria-label="Précisez le programme, le calendrier et le lien vers votre DCE si disponible." placeholder="Décrivez votre projet..."
       required></textarea>
 
-    <button type="submit">
+    <button class="cta" type="submit">
       Envoyer ma demande
     </button>
 
-  </form>
-
-</section>
-
-<footer>
-  &copy; 2025 ODELEC - Expert en installations électriques. Tous droits réservés.
-</footer>
-
+  </form></section></main>
+<footer><span>© 2026 ODELEC</span><a href="contact.html">Contact</a><a href="#haut">Haut de page ↑</a></footer>
+<dialog aria-label="Photos des réalisations"><button id="close" aria-label="Fermer">×</button><img alt=""><div class="row"><button id="prev" aria-label="Précédent">←</button><div aria-live="polite"><strong></strong><small></small></div><button id="next" aria-label="Suivant">→</button></div></dialog>
 <script>
-const params = new URLSearchParams(window.location.search);
-if (params.get("source") === "particulier") {
-  document.getElementById("particulier-btn").style.display = "block";
+const q=s=>document.querySelector(s), nav=q('nav'), menu=q('#menu'), more=q('#more'), cards=[...document.querySelectorAll('.project')], viewer=q('dialog');
+function toggle(open){nav.classList.toggle('open',open);menu.setAttribute('aria-expanded',open)}
+menu.onclick=()=>toggle(!nav.classList.contains('open'));
+nav.onclick=()=>toggle(false);
+more.onclick=()=>{
+ const expand=cards[3].hidden;
+ cards.slice(3).forEach(c=>c.hidden=!expand);
+ more.setAttribute('aria-expanded',expand);
+ more.textContent=expand?'Réduire la galerie ↑':'Voir les 13 réalisations ↓';
+ if(expand)cards[3].focus({preventScroll:true});
+ else q('#realisation').scrollIntoView();
+};
+let current=0,start;
+function show(i){
+ current=(i+cards.length)%cards.length;
+ const card=cards[current],city=card.querySelector('strong').textContent;
+ q('dialog img').src=card.querySelector('img').src;
+ q('dialog img').alt=city;
+ q('dialog strong').textContent=city+' · '+(current+1)+' / '+cards.length;
+ q('dialog small').textContent=card.querySelector('span').textContent+' — '+card.querySelector('small').textContent;
+ if(!viewer.open)viewer.showModal();
 }
-</script>
-
-</body>
-</html>
+cards.forEach((c,i)=>c.onclick=()=>show(i));
+q('#caption').onclick=()=>show(2);
+q('#close').onclick=()=>viewer.close();
+q('#prev').onclick=()=>show(current-1);
+q('#next').onclick=()=>show(current+1);
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape')toggle(false);
+ if(viewer.open && ['ArrowRight','ArrowLeft'].includes(e.key))show(current+(e.key==='ArrowRight'?1:-1));
+});
+viewer.ontouchstart=e=>start=e.touches[0].clientX;
+viewer.ontouchend=e=>{const d=e.changedTouches[0].clientX-start;if(Math.abs(d)>55)show(current+(d<0?1:-1))};
+</script></body></html>
